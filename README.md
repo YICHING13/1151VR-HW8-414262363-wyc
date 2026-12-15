@@ -17,6 +17,7 @@ https://github.com/YICHING13/1151VR-HW8-414262363-wyc
 
 ## YouTube 影片連結
 
+https://youtu.be/xIbC-qD7Aa4
 
 
 ## 一、製作流程
